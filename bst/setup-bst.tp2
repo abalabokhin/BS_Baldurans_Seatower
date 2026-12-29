@@ -213,6 +213,11 @@ LANGUAGE ~Simplified Chinese~ ~schinese~ ~bst/language/english/bst_install.tra~
 			   ~bst/language/schinese/bst_setup.tra~
 			   ~bst/language/schinese/bst_highlevel.tra~
 
+LANGUAGE ~Russian~ ~russian~ ~bst/language/english/bst_install.tra~
+			   ~bst/language/english/bst_setup.tra~
+			   ~bst/language/russian/bst_setup.tra~
+			   ~bst/language/russian/bst_highlevel.tra~
+
 
 BEGIN @1000001
 DESIGNATED 0
